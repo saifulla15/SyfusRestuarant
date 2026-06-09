@@ -1,0 +1,38 @@
+.navbar{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ background:#e23744;
+ padding:15px 40px;
+}
+.logo{
+ color:white;
+ font-size:30px;
+ font-weight:bold;
+}
+ul{
+ display:flex;
+ list-style:none;
+}
+li{
+ margin:0 15px;
+ position:relative;
+}
+a{
+ text-decoration:none;
+ color:white;
+}
+.dropdown-content{
+ display:none;
+ position:absolute;
+ background:white;
+ min-width:150px;
+}
+.dropdown-content a{
+ color:black;
+ display:block;
+ padding:10px;
+}
+.dropdown:hover .dropdown-content{
+ display:block;
+}

@@ -1,0 +1,11 @@
+<h1 class="title">Menu</h1>
+<div class="food-container">
+<div class="food-card" *ngFor="let item of drinks">
+<img [src]="item.image">
+<h3>{{item.name}}</h3>
+<p>₹{{item.price}}</p>
+<button class="order-btn">
+           Order Now
+</button>
+</div>
+</div>
